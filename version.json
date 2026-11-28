@@ -1,6 +1,6 @@
 {
-  "versionCode": 140,
-  "versionName": "1.0.140",
-  "apk": "Sesiones-140.apk",
-  "notas": "• Tema MP206: interruptores, opciones elegidas y la pestaña activa ahora en el mismo color.\n• El Fondo vivo usa los colores de la paleta MP206.\n• Con el tema apagado, todo se ve igual que antes."
+  "versionCode": 141,
+  "versionName": "1.0.141",
+  "apk": "Sesiones-141.apk",
+  "notas": "• Abonos: al registrar un pago puedes escribir solo una parte; se descuenta primero del paquete más antiguo.\n• Si un paquete terminado sigue sin pagar, la tarjeta, la ficha y el widget muestran el total que se debe.\n• En la ficha cada paquete dice cuánto se pagó y cuánto falta.\n• Al empezar un paquete nuevo con deuda, la app te avisa."
 }
