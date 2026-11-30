@@ -1,6 +1,6 @@
 {
-  "versionCode": 100148,
-  "versionName": "1.0.142-dev.148",
-  "apk": "Sesiones-Dev-148.apk",
-  "notas": "• Onda de éxito al registrar una sesión, como en la versión normal.\n• Calendario: «sin registrar» muestra la lista de lo que falta, con glow rojo.\n• Pagos con la tarjeta original (línea de luz y animación).\n• Menú de vidrio al mantener apretada una tarjeta.\n• Títulos con el logo de Sesiones.\n• Sesiones Dev ya se actualiza sola desde la app."
+  "versionCode": 100151,
+  "versionName": "1.0.142-dev.151",
+  "apk": "Sesiones-Dev-151.apk",
+  "notas": "• Inteligente / A–Z, Sistema / Claro / Oscuro y Mes / Semana con el nuevo grupo de botones conectados (Material 3 Expressive).\n• Tema MP206: la pestaña elegida de la barra va en verde."
 }
