@@ -1,6 +1,6 @@
 {
-  "versionCode": 100151,
-  "versionName": "1.0.142-dev.151",
-  "apk": "Sesiones-Dev-151.apk",
-  "notas": "• Inteligente / A–Z, Sistema / Claro / Oscuro y Mes / Semana con el nuevo grupo de botones conectados (Material 3 Expressive).\n• Tema MP206: la pestaña elegida de la barra va en verde."
+  "versionCode": 100152,
+  "versionName": "1.0.142-dev.152",
+  "apk": "Sesiones-Dev-152.apk",
+  "notas": "• El calendario completo, ahora en Compose: mes con la ola de días, semana, agenda del día y la lista de sin registrar con glow rojo.\n• Registrar desde la agenda tiene la onda de éxito."
 }
