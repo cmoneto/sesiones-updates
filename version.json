@@ -1,6 +1,6 @@
 {
-  "versionCode": 142,
-  "versionName": "1.0.142",
-  "apk": "Sesiones-142.apk",
-  "notas": "• Guía nueva: te lleva paso a paso, sobre la app, a crear tu primer cliente y marcar su primera sesión.\n• Nuevo cliente con textos más claros y sin la vista previa del widget arriba."
+  "versionCode": 143,
+  "versionName": "1.0.9",
+  "apk": "Sesiones-143.apk",
+  "notas": "• Versión 1.0.9.\n• Tema MP206 en Ajustes › Apariencia; se quita el tema Metro.\n• Botones conectados (Inteligente/A–Z, Sistema/Claro/Oscuro, Mes/Semana); Largas/Compactas solo con pellizco.\n• Nuevo: registrar manteniendo presionado el +1 (Ajustes › Registrar una sesión).\n• «N sin registrar» con la lista en rojo, carrusel de paquetes en la ficha y planes más claros."
 }
