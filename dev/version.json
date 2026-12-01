@@ -1,6 +1,6 @@
 {
-  "versionCode": 100166,
-  "versionName": "1.0.142-dev.166",
-  "apk": "Sesiones-Dev-166.apk",
-  "notas": "El carrusel de paquetes de la ficha llega a los bordes, sin hueco."
+  "versionCode": 100168,
+  "versionName": "1.0.142-dev.168",
+  "apk": "Sesiones-Dev-168.apk",
+  "notas": "Editar cliente sin la vista previa del widget, y las píldoras de pago con el brillo de la versión normal."
 }
