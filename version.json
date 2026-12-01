@@ -1,6 +1,6 @@
 {
-  "versionCode": 143,
-  "versionName": "1.0.9",
-  "apk": "Sesiones-143.apk",
-  "notas": "• Versión 1.0.9.\n• Tema MP206 en Ajustes › Apariencia; se quita el tema Metro.\n• Botones conectados (Inteligente/A–Z, Sistema/Claro/Oscuro, Mes/Semana); Largas/Compactas solo con pellizco.\n• Nuevo: registrar manteniendo presionado el +1 (Ajustes › Registrar una sesión).\n• «N sin registrar» con la lista en rojo, carrusel de paquetes en la ficha y planes más claros."
+  "versionCode": 144,
+  "versionName": "1.1",
+  "apk": "Sesiones-144.apk",
+  "notas": "• Versión 1.1, la primera pública en Google Play.\n• Con el tema MP206 ya no aparece Negro puro.\n• Trae todo lo de la 1.0.9: tema MP206, botones conectados, registrar manteniendo el +1, carrusel de paquetes y más."
 }
