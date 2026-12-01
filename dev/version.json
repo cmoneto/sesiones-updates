@@ -1,6 +1,6 @@
 {
-  "versionCode": 100170,
-  "versionName": "1.0.142-dev.170",
-  "apk": "Sesiones-Dev-170.apk",
-  "notas": "El Fondo vivo ahora sí se ve en todas las pantallas."
+  "versionCode": 100171,
+  "versionName": "1.0.142-dev.171",
+  "apk": "Sesiones-Dev-171.apk",
+  "notas": "El pellizco solo mueve las tarjetas, y el título se desvanece al hacer scroll como en la versión normal."
 }
