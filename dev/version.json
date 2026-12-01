@@ -1,6 +1,6 @@
 {
-  "versionCode": 100163,
-  "versionName": "1.0.142-dev.163",
-  "apk": "Sesiones-Dev-163.apk",
-  "notas": "Toda la app en Compose: ficha del cliente, Nuevo/Editar cliente, hoja de pago, planes, Mis tarjetas, Compartir tarjeta, lector QR, la guía completa, los avisos de la lista y la configuración de widgets."
+  "versionCode": 100164,
+  "versionName": "1.0.142-dev.164",
+  "apk": "Sesiones-Dev-164.apk",
+  "notas": "Correcciones: «sin registrar» junto al título del calendario, píldoras que ya no cortan el texto, tarjetas que entran en orden y carrusel de paquetes en la ficha."
 }
