@@ -1,6 +1,6 @@
 {
-  "versionCode": 100152,
-  "versionName": "1.0.142-dev.152",
-  "apk": "Sesiones-Dev-152.apk",
-  "notas": "• El calendario completo, ahora en Compose: mes con la ola de días, semana, agenda del día y la lista de sin registrar con glow rojo.\n• Registrar desde la agenda tiene la onda de éxito."
+  "versionCode": 100163,
+  "versionName": "1.0.142-dev.163",
+  "apk": "Sesiones-Dev-163.apk",
+  "notas": "Toda la app en Compose: ficha del cliente, Nuevo/Editar cliente, hoja de pago, planes, Mis tarjetas, Compartir tarjeta, lector QR, la guía completa, los avisos de la lista y la configuración de widgets."
 }
