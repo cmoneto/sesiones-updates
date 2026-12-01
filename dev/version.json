@@ -1,6 +1,6 @@
 {
-  "versionCode": 100164,
-  "versionName": "1.0.142-dev.164",
-  "apk": "Sesiones-Dev-164.apk",
-  "notas": "Correcciones: «sin registrar» junto al título del calendario, píldoras que ya no cortan el texto, tarjetas que entran en orden y carrusel de paquetes en la ficha."
+  "versionCode": 100165,
+  "versionName": "1.0.142-dev.165",
+  "apk": "Sesiones-Dev-165.apk",
+  "notas": "La entrada de las tarjetas solo al abrir (en orden) y el scroll más liviano."
 }
