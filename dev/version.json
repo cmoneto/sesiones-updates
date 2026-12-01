@@ -1,6 +1,6 @@
 {
-  "versionCode": 100171,
-  "versionName": "1.0.142-dev.171",
-  "apk": "Sesiones-Dev-171.apk",
-  "notas": "El pellizco solo mueve las tarjetas, y el título se desvanece al hacer scroll como en la versión normal."
+  "versionCode": 100172,
+  "versionName": "1.0.142-dev.172",
+  "apk": "Sesiones-Dev-172.apk",
+  "notas": "Nuevo: registrar manteniendo presionado el +1 (Ajustes › Registrar una sesión › Mantener)."
 }
