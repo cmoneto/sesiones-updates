@@ -1,6 +1,6 @@
 {
-  "versionCode": 100165,
-  "versionName": "1.0.142-dev.165",
-  "apk": "Sesiones-Dev-165.apk",
-  "notas": "La entrada de las tarjetas solo al abrir (en orden) y el scroll más liviano."
+  "versionCode": 100166,
+  "versionName": "1.0.142-dev.166",
+  "apk": "Sesiones-Dev-166.apk",
+  "notas": "El carrusel de paquetes de la ficha llega a los bordes, sin hueco."
 }
