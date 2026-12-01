@@ -1,6 +1,6 @@
 {
-  "versionCode": 144,
+  "versionCode": 145,
   "versionName": "1.1",
-  "apk": "Sesiones-144.apk",
-  "notas": "• Versión 1.1, la primera pública en Google Play.\n• Con el tema MP206 ya no aparece Negro puro.\n• Trae todo lo de la 1.0.9: tema MP206, botones conectados, registrar manteniendo el +1, carrusel de paquetes y más."
+  "apk": "Sesiones-145.apk",
+  "notas": "• WhatsApp con el código del país de tu celular (ya no siempre +51).\n• Clientes de otro país: escribe su número con + y su código.\n• Versión 1.1: sin el aviso de testers y sin Negro puro con el tema MP206."
 }
