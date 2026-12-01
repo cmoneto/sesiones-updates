@@ -1,6 +1,6 @@
 {
-  "versionCode": 100168,
-  "versionName": "1.0.142-dev.168",
-  "apk": "Sesiones-Dev-168.apk",
-  "notas": "Editar cliente sin la vista previa del widget, y las píldoras de pago con el brillo de la versión normal."
+  "versionCode": 100169,
+  "versionName": "1.0.142-dev.169",
+  "apk": "Sesiones-Dev-169.apk",
+  "notas": "Ajustes: «Incluir el domingo» y los demás interruptores se actualizan al tocarlos."
 }
