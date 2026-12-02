@@ -1,6 +1,6 @@
 {
-  "versionCode": 146,
+  "versionCode": 147,
   "versionName": "1.1",
-  "apk": "Sesiones-146.apk",
-  "notas": "• Nuevo diseño por defecto: tema MP206 con fondo vivo.\n• Una sesión se marca manteniendo presionado el +1.\n• Puedes volver a como estaba en Ajustes."
+  "apk": "Sesiones-147.apk",
+  "notas": "• Mantener el +1: ahora siempre hay que mantener 1 segundo y se ve el anillo, también con ahorro de batería."
 }
