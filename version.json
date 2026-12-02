@@ -1,6 +1,6 @@
 {
-  "versionCode": 148,
+  "versionCode": 149,
   "versionName": "1.1",
-  "apk": "Sesiones-148.apk",
-  "notas": "• Mantener el +1 arreglado: mantén 1 segundo, el anillo se llena y explota al marcar.\n• Editar cliente ya no muestra la vista previa de la tarjeta."
+  "apk": "Sesiones-149.apk",
+  "notas": "• Las tarjetas ya no se quedan pequeñas e inclinadas en Mis clientes."
 }
