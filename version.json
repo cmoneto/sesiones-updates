@@ -1,6 +1,6 @@
 {
-  "versionCode": 147,
+  "versionCode": 148,
   "versionName": "1.1",
-  "apk": "Sesiones-147.apk",
-  "notas": "• Mantener el +1: ahora siempre hay que mantener 1 segundo y se ve el anillo, también con ahorro de batería."
+  "apk": "Sesiones-148.apk",
+  "notas": "• Mantener el +1 arreglado: mantén 1 segundo, el anillo se llena y explota al marcar.\n• Editar cliente ya no muestra la vista previa de la tarjeta."
 }
