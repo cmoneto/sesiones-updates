@@ -1,6 +1,6 @@
 {
-  "versionCode": 100192,
-  "versionName": "2.0.192",
-  "apk": "Sesiones-Dev-192.apk",
-  "notas": "En la ficha de cada cliente, un botón flotante del Laboratorio para probar el fondo: tonal, análogo o complementario, y la intensidad del color, en vivo."
+  "versionCode": 100196,
+  "versionName": "2.0.196",
+  "apk": "Sesiones-Dev-196.apk",
+  "notas": "Fold: ficha en dos columnas desde arriba y paquetes en pila vertical (desliza hacia abajo). Color dentro de la tarjeta del cliente al editar. Vuelven las animaciones interiores de las tarjetas. Fondo tonal al 50 %."
 }
