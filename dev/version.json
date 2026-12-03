@@ -1,6 +1,6 @@
 {
-  "versionCode": 100177,
-  "versionName": "1.0.142-dev.177",
-  "apk": "Sesiones-Dev-177.apk",
-  "notas": "La ficha entra con la animación de la versión normal, el aviso del plan brilla bien y la opción de seguir gratis se explica mejor."
+  "versionCode": 100178,
+  "versionName": "2.0.178",
+  "apk": "Sesiones-Dev-178.apk",
+  "notas": "Sesiones Dev pasa a llamarse 2.0. Trae todo lo de Sesiones 1.1: tema MP206 en Apariencia, WhatsApp con el código de tu país y mantener el +1 por defecto."
 }
