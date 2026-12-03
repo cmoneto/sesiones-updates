@@ -1,6 +1,6 @@
 {
-  "versionCode": 100180,
-  "versionName": "2.0.180",
-  "apk": "Sesiones-Dev-180.apk",
-  "notas": "Editar cliente con un solo estilo de botones, Volver y Guardar arriba, y un aviso si sales sin guardar. Los botones unidos se ensanchan al apretarlos."
+  "versionCode": 100182,
+  "versionName": "2.0.182",
+  "apk": "Sesiones-Dev-182.apk",
+  "notas": "Al tocar un cliente, su tarjeta crece hasta llenar la pantalla y la ficha aparece enfocándose. Íconos en las acciones de la ficha y lista de sesiones más compacta."
 }
