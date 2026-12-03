@@ -1,6 +1,6 @@
 {
-  "versionCode": 100191,
-  "versionName": "2.0.191",
-  "apk": "Sesiones-Dev-191.apk",
-  "notas": "Fondo del cliente tonal (su mismo color en varias intensidades). En Ajustes › Laboratorio puedes cambiarlo a análogo o complementario para comparar."
+  "versionCode": 100192,
+  "versionName": "2.0.192",
+  "apk": "Sesiones-Dev-192.apk",
+  "notas": "En la ficha de cada cliente, un botón flotante del Laboratorio para probar el fondo: tonal, análogo o complementario, y la intensidad del color, en vivo."
 }
