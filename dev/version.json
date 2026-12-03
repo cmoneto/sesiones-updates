@@ -1,6 +1,6 @@
 {
-  "versionCode": 100196,
-  "versionName": "2.0.196",
-  "apk": "Sesiones-Dev-196.apk",
-  "notas": "Fold: ficha en dos columnas desde arriba y paquetes en pila vertical (desliza hacia abajo). Color dentro de la tarjeta del cliente al editar. Vuelven las animaciones interiores de las tarjetas. Fondo tonal al 50 %."
+  "versionCode": 100197,
+  "versionName": "2.0.197",
+  "apk": "Sesiones-Dev-197.apk",
+  "notas": "Nuevo en Ajustes › Laboratorio: «Moverse con el celular». Al inclinarlo, el fondo vivo, las partículas y el brillo del vidrio de las tarjetas se mueven."
 }
