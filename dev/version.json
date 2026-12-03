@@ -1,6 +1,6 @@
 {
-  "versionCode": 100179,
-  "versionName": "2.0.179",
-  "apk": "Sesiones-Dev-179.apk",
-  "notas": "Ficha del cliente: Volver y Editar juntos al lado del nombre, sin el número de WhatsApp, y los paquetes de los costados más chicos y centrados. Menos margen arriba en toda la app."
+  "versionCode": 100180,
+  "versionName": "2.0.180",
+  "apk": "Sesiones-Dev-180.apk",
+  "notas": "Editar cliente con un solo estilo de botones, Volver y Guardar arriba, y un aviso si sales sin guardar. Los botones unidos se ensanchan al apretarlos."
 }
