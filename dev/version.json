@@ -1,6 +1,6 @@
 {
-  "versionCode": 100190,
-  "versionName": "2.0.190",
-  "apk": "Sesiones-Dev-190.apk",
-  "notas": "Fondo vivo de cada cliente: negro, su color y el complementario, más visible y con partículas. Las tarjetas muestran solo el color del cliente."
+  "versionCode": 100191,
+  "versionName": "2.0.191",
+  "apk": "Sesiones-Dev-191.apk",
+  "notas": "Fondo del cliente tonal (su mismo color en varias intensidades). En Ajustes › Laboratorio puedes cambiarlo a análogo o complementario para comparar."
 }
