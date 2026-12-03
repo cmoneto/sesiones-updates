@@ -1,6 +1,6 @@
 {
-  "versionCode": 100188,
-  "versionName": "2.0.188",
-  "apk": "Sesiones-Dev-188.apk",
-  "notas": "Nuevo en Ajustes › Laboratorio: «Paquete actual vivo», un degradé que se mueve despacio detrás del paquete actual (apagado por defecto)."
+  "versionCode": 100189,
+  "versionName": "2.0.189",
+  "apk": "Sesiones-Dev-189.apk",
+  "notas": "En el tema normal, el vidrio de la ficha y del formulario toma un poco del color del cliente, y el fondo vivo se adapta a su color. Fuera de las fichas, el fondo pasa a grafito (sin el morado)."
 }
