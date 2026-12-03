@@ -1,6 +1,6 @@
 {
-  "versionCode": 100189,
-  "versionName": "2.0.189",
-  "apk": "Sesiones-Dev-189.apk",
-  "notas": "En el tema normal, el vidrio de la ficha y del formulario toma un poco del color del cliente, y el fondo vivo se adapta a su color. Fuera de las fichas, el fondo pasa a grafito (sin el morado)."
+  "versionCode": 100190,
+  "versionName": "2.0.190",
+  "apk": "Sesiones-Dev-190.apk",
+  "notas": "Fondo vivo de cada cliente: negro, su color y el complementario, más visible y con partículas. Las tarjetas muestran solo el color del cliente."
 }
