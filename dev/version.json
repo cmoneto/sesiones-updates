@@ -1,6 +1,6 @@
 {
-  "versionCode": 100178,
-  "versionName": "2.0.178",
-  "apk": "Sesiones-Dev-178.apk",
-  "notas": "Sesiones Dev pasa a llamarse 2.0. Trae todo lo de Sesiones 1.1: tema MP206 en Apariencia, WhatsApp con el código de tu país y mantener el +1 por defecto."
+  "versionCode": 100179,
+  "versionName": "2.0.179",
+  "apk": "Sesiones-Dev-179.apk",
+  "notas": "Ficha del cliente: Volver y Editar juntos al lado del nombre, sin el número de WhatsApp, y los paquetes de los costados más chicos y centrados. Menos margen arriba en toda la app."
 }
