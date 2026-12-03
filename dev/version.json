@@ -1,6 +1,6 @@
 {
-  "versionCode": 100182,
-  "versionName": "2.0.182",
-  "apk": "Sesiones-Dev-182.apk",
-  "notas": "Al tocar un cliente, su tarjeta crece hasta llenar la pantalla y la ficha aparece enfocándose. Íconos en las acciones de la ficha y lista de sesiones más compacta."
+  "versionCode": 100185,
+  "versionName": "2.0.185",
+  "apk": "Sesiones-Dev-185.apk",
+  "notas": "La tarjeta del cliente se convierte en su ficha: el nombre, el 3 de 12, la barra y el pago viajan a su lugar. Números que ruedan y anillo de color que viaja al editar. SESIONES arriba en la ficha."
 }
