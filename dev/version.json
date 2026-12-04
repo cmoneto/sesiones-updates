@@ -1,6 +1,6 @@
 {
-  "versionCode": 100201,
-  "versionName": "2.0.201",
-  "apk": "Sesiones-Dev-201.apk",
-  "notas": "Tema claro minimal: fondo blanco que baja a gris perla, con manchas grises que se mueven lento y sin partículas. Dentro de un cliente, su color apenas visible en el fondo. Tarjetas de vidrio blanco con sombra suave; el color del cliente solo en el punto, la barra y el +1 (en pastel)."
+  "versionCode": 100202,
+  "versionName": "2.0.202",
+  "apk": "Sesiones-Dev-202.apk",
+  "notas": "Tema claro: los colores de los clientes ahora son vivos (el amarillo es amarillo, no mostaza) y las tarjetas son de vidrio más blanco, sin el color del cliente detrás."
 }
