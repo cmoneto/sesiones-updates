@@ -1,6 +1,6 @@
 {
-  "versionCode": 100197,
-  "versionName": "2.0.197",
-  "apk": "Sesiones-Dev-197.apk",
-  "notas": "Nuevo en Ajustes › Laboratorio: «Moverse con el celular». Al inclinarlo, el fondo vivo, las partículas y el brillo del vidrio de las tarjetas se mueven."
+  "versionCode": 100198,
+  "versionName": "2.0.198",
+  "apk": "Sesiones-Dev-198.apk",
+  "notas": "Al entrar a un cliente, la barra se llena y los montos cuentan. Editar: números que cambian por dígito, WhatsApp más compacto, tarjetas que cambian de tamaño con animación y el color que cambia suave. Fondo vivo visible en Clientes, Calendario y Pagos. Fold: columnas alineadas y paquetes en pila que rota."
 }
