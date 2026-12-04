@@ -1,6 +1,6 @@
 {
-  "versionCode": 100208,
-  "versionName": "2.0.208",
-  "apk": "Sesiones-Dev-208.apk",
-  "notas": "Fold y tablet como en la versión de Play: los clientes en columnas que se deslizan de lado (una por gesto, con puntos debajo), y la barra vertical de Play con Inteligente / A–Z arriba. Dentro de un cliente, el encabezado sube al hacer scroll. Pago por sesión: la barra marca todas las sesiones del mes; las que faltan pagar en el color del pago."
+  "versionCode": 100209,
+  "versionName": "2.0.209",
+  "apk": "Sesiones-Dev-209.apk",
+  "notas": "Fold: en Calendario el mes queda fijo a la izquierda y solo la agenda de la derecha se desliza, con Mes / Semana junto al nombre del mes. Dentro de un cliente, el encabezado se va al hacer scroll y luego cada columna sigue sola. En Clientes, la tercera columna queda más escondida. La barra de menú es un poco más oscura en el tema oscuro."
 }
