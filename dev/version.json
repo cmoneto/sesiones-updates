@@ -1,6 +1,6 @@
 {
-  "versionCode": 100202,
-  "versionName": "2.0.202",
-  "apk": "Sesiones-Dev-202.apk",
-  "notas": "Tema claro: los colores de los clientes ahora son vivos (el amarillo es amarillo, no mostaza) y las tarjetas son de vidrio más blanco, sin el color del cliente detrás."
+  "versionCode": 100203,
+  "versionName": "2.0.203",
+  "apk": "Sesiones-Dev-203.apk",
+  "notas": "Tema claro: el color del cliente en el fondo y alrededor del paquete actual ahora es mucho más sutil."
 }
