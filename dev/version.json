@@ -1,6 +1,6 @@
 {
-  "versionCode": 100218,
-  "versionName": "2.0.218",
-  "apk": "Sesiones-Dev-218.apk",
-  "notas": "Tema claro, botón ◐: nuevo control «Esmerilado» (bájalo para que las tarjetas dejen ver el fondo vivo de verdad) y, para el paquete actual, el color del cliente adentro, en el borde y en el halo."
+  "versionCode": 100219,
+  "versionName": "2.0.219",
+  "apk": "Sesiones-Dev-219.apk",
+  "notas": "Tema claro, dentro de un cliente: botón ◐ abajo a la derecha con un panel chico. Elige qué ajustar (vidrio, esmerilado, borde, sombra, brillo, color del paquete, color del fondo) y desliza mirando las tarjetas."
 }
