@@ -1,6 +1,6 @@
 {
-  "versionCode": 100200,
-  "versionName": "2.0.200",
-  "apk": "Sesiones-Dev-200.apk",
-  "notas": "Tarjetas nuevas. Dentro del cliente: el paquete actual con su punto, la barra que se enciende hacia la última sesión, y Empezó / Siguiente / Termina en columnas con iconos que se mueven al entrar. En Clientes: «4 de 13» en su fila, una línea con iconos debajo y el +1 centrado. Editar: por paquete / por sesión cambia de tamaño suave, sin rebote."
+  "versionCode": 100201,
+  "versionName": "2.0.201",
+  "apk": "Sesiones-Dev-201.apk",
+  "notas": "Tema claro minimal: fondo blanco que baja a gris perla, con manchas grises que se mueven lento y sin partículas. Dentro de un cliente, su color apenas visible en el fondo. Tarjetas de vidrio blanco con sombra suave; el color del cliente solo en el punto, la barra y el +1 (en pastel)."
 }
