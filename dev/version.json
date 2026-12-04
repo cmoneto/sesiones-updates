@@ -1,6 +1,6 @@
 {
-  "versionCode": 100212,
-  "versionName": "2.0.212",
-  "apk": "Sesiones-Dev-212.apk",
-  "notas": "Fold: en Calendario, al deslizar la agenda primero sube todo hasta que el título desaparece y el mes queda arriba completo; luego solo sigue la agenda. En Clientes, las columnas quedan alineadas: si una columna empieza a mitad de un grupo, repite su título arriba. Se quitó el menú ⋮ de Clientes."
+  "versionCode": 100215,
+  "versionName": "2.0.215",
+  "apk": "Sesiones-Dev-215.apk",
+  "notas": "Ajustes › Apariencia más clara: primero el estilo (Sesiones o MP206, con su vista de día y noche) y después Automático / Claro / Oscuro. Clientes por sesión: la barra queda siempre en el color del cliente; lo que debe se ve en la etiqueta."
 }
