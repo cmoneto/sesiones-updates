@@ -1,6 +1,6 @@
 {
-  "versionCode": 100198,
-  "versionName": "2.0.198",
-  "apk": "Sesiones-Dev-198.apk",
-  "notas": "Al entrar a un cliente, la barra se llena y los montos cuentan. Editar: números que cambian por dígito, WhatsApp más compacto, tarjetas que cambian de tamaño con animación y el color que cambia suave. Fondo vivo visible en Clientes, Calendario y Pagos. Fold: columnas alineadas y paquetes en pila que rota."
+  "versionCode": 100200,
+  "versionName": "2.0.200",
+  "apk": "Sesiones-Dev-200.apk",
+  "notas": "Tarjetas nuevas. Dentro del cliente: el paquete actual con su punto, la barra que se enciende hacia la última sesión, y Empezó / Siguiente / Termina en columnas con iconos que se mueven al entrar. En Clientes: «4 de 13» en su fila, una línea con iconos debajo y el +1 centrado. Editar: por paquete / por sesión cambia de tamaño suave, sin rebote."
 }
