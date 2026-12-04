@@ -1,6 +1,6 @@
 {
-  "versionCode": 100215,
-  "versionName": "2.0.215",
-  "apk": "Sesiones-Dev-215.apk",
-  "notas": "Ajustes › Apariencia más clara: primero el estilo (Sesiones o MP206, con su vista de día y noche) y después Automático / Claro / Oscuro. Clientes por sesión: la barra queda siempre en el color del cliente; lo que debe se ve en la etiqueta."
+  "versionCode": 100217,
+  "versionName": "2.0.217",
+  "apk": "Sesiones-Dev-217.apk",
+  "notas": "Tema claro: botón ◐ abajo a la izquierda en Clientes y dentro de cada cliente para ajustar en vivo la transparencia de las tarjetas, el borde, la sombra y el brillo. Abajo del panel salen los números para pasárselos a Claude."
 }
