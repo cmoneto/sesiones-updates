@@ -1,6 +1,6 @@
 {
-  "versionCode": 100205,
-  "versionName": "2.0.205",
-  "apk": "Sesiones-Dev-205.apk",
-  "notas": "La barra de abajo vuelve a ser la de la versión de Play: flotante de vidrio, la pestaña elegida con su nombre y una gota que se desliza (también se arrastra), crece al apretarla y el + solo en Clientes. En el tema claro, la gota es negra y el + va en un círculo negro."
+  "versionCode": 100208,
+  "versionName": "2.0.208",
+  "apk": "Sesiones-Dev-208.apk",
+  "notas": "Fold y tablet como en la versión de Play: los clientes en columnas que se deslizan de lado (una por gesto, con puntos debajo), y la barra vertical de Play con Inteligente / A–Z arriba. Dentro de un cliente, el encabezado sube al hacer scroll. Pago por sesión: la barra marca todas las sesiones del mes; las que faltan pagar en el color del pago."
 }
