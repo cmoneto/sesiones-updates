@@ -1,6 +1,6 @@
 {
-  "versionCode": 151,
-  "versionName": "2.1",
-  "apk": "Sesiones-151.apk",
-  "notas": "• Diseño nuevo: tarjetas con íconos y animaciones.\n• Tema claro minimal y estilo Sesiones o MP206.\n• Tablets y plegables con columnas que se deslizan.\n• Correcciones."
+  "versionCode": 153,
+  "versionName": "2.1.153",
+  "apk": "Sesiones-153.apk",
+  "notas": "• Paquete actual vivo y Moverse con el celular vienen encendidos (Ajustes › Apariencia, debajo de Fondo vivo).\n• Tema claro: la sombra suave de las tarjetas ahora sí se ve.\n• Correcciones."
 }
