@@ -1,6 +1,6 @@
 {
-  "versionCode": 100220,
-  "versionName": "2.0.220",
-  "apk": "Sesiones-Dev-220.apk",
-  "notas": "Tema claro con tus valores: vidrio 66 y color del cliente en el fondo 19 (lo demás igual)."
+  "versionCode": 100222,
+  "versionName": "2.0.222",
+  "apk": "Sesiones-Dev-222.apk",
+  "notas": "• Paquete actual vivo y Moverse con el celular vienen encendidos (ahora están en Ajustes › Apariencia, debajo de Fondo vivo).\n• Laboratorio: Ajustes › Laboratorio › Sombra de las tarjetas abre un panel sobre Clientes para ajustar color, opacidad, difuminado, distancia y tamaño de la sombra de cada tarjeta (se guarda por tema).\n• Tema claro: la sombra suave de las tarjetas de la lista ahora sí se ve."
 }
