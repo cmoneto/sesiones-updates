@@ -1,6 +1,6 @@
 {
-  "versionCode": 155,
-  "versionName": "2.1.155",
-  "apk": "Sesiones-155.apk",
-  "notas": "• Colores afinados en Sesiones claro y oscuro: paquete vivo más suave, fondo y vidrio con tus valores.\n• En Ajustes, lo que solo tiene el APK (Laboratorio, Actualizaciones, Versión clásica) se ve en rojo."
+  "versionCode": 156,
+  "versionName": "2.1.156",
+  "apk": "Sesiones-156.apk",
+  "notas": "• El paquete actual vivo queda siempre activo (ya no es una opción).\n• El botón ◐ de ajustes visuales en la ficha se enciende en Ajustes › Laboratorio."
 }
