@@ -1,6 +1,6 @@
 {
-  "versionCode": 156,
-  "versionName": "2.1.156",
-  "apk": "Sesiones-156.apk",
-  "notas": "• El paquete actual vivo queda siempre activo (ya no es una opción).\n• El botón ◐ de ajustes visuales en la ficha se enciende en Ajustes › Laboratorio."
+  "versionCode": 158,
+  "versionName": "2.1.158",
+  "apk": "Sesiones-158.apk",
+  "notas": "• El tema MP206 ahora se llama Nitro.\n• Nitro claro: los colores de cada cliente son estridentes.\n• La tarjeta del paquete en la ficha es más clara.\n• App más liviana y rápida (código optimizado)."
 }
