@@ -1,6 +1,6 @@
 {
-  "versionCode": 158,
-  "versionName": "2.1.158",
-  "apk": "Sesiones-158.apk",
-  "notas": "• El tema MP206 ahora se llama Nitro.\n• Nitro claro: los colores de cada cliente son estridentes.\n• La tarjeta del paquete en la ficha es más clara.\n• App más liviana y rápida (código optimizado)."
+  "versionCode": 159,
+  "versionName": "2.1.159",
+  "apk": "Sesiones-159.apk",
+  "notas": "• Nitro claro: el mismo fondo vivo de Sesiones claro, con el tinte tenue del color del cliente en su pantalla.\n• Nitro claro: la tarjeta del paquete actual en crema con degradé a lavanda."
 }
