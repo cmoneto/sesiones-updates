@@ -1,6 +1,6 @@
 {
-  "versionCode": 161,
-  "versionName": "2.1.161",
-  "apk": "Sesiones-161.apk",
-  "notas": "• Nitro claro: todas las tarjetas son blanco translúcido y dejan ver el fondo vivo con el color del cliente.\n• Tablet y Fold: los paquetes apilados ya no son transparentes."
+  "versionCode": 163,
+  "versionName": "2.1.163",
+  "apk": "Sesiones-163.apk",
+  "notas": "• Sesiones claro: tarjetas más blancas y limpias, como en el diseño.\n• Sesiones claro: el paquete escondido brilla en el color del cliente y se apaga al jalarlo.\n• Tablet y Fold: los paquetes apilados de Sesiones claro ya no son transparentes.\n• Calendario de Sesiones claro: «Sin registrar» ahora es un aro punteado.\n• «Debe 1 paquete» en singular y textos de respaldo más claros."
 }
