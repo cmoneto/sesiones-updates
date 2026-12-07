@@ -1,6 +1,6 @@
 {
-  "versionCode": 165,
-  "versionName": "2.1.165",
-  "apk": "Sesiones-165.apk",
-  "notas": "• Clientes: sin píldora de pago. Lo que se debe aparece como texto en su color al final de la línea de abajo, solo cuando hay algo que cobrar. Tócalo para cobrar.\n• En todos los temas, claro y oscuro."
+  "versionCode": 166,
+  "versionName": "2.1.166",
+  "apk": "Sesiones-166.apk",
+  "notas": "• Nitro queda solo en tu APK (en rojo en Ajustes); en Play se usa Sesiones.\n• Sesiones claro: gris del tema en lugar del beige, colores vivos al elegir el color y el resumen de Pagos sin tarjeta.\n• Botones conectados en Registrar pago y Compartir tarjeta; atrás a la derecha del título.\n• Los montos de la ficha cuentan en medio segundo, sin quedarse en 0."
 }
