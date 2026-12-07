@@ -1,6 +1,6 @@
 {
-  "versionCode": 164,
-  "versionName": "2.1.164",
-  "apk": "Sesiones-164.apk",
-  "notas": "• Sesiones claro: el fondo de Clientes, Calendario, Pagos y Ajustes es más claro.\n• Sesiones claro: el paquete escondido brilla desde sus bordes hacia adentro, sin cortarse.\n• Sesiones claro: las tarjetas de Calendario, Pagos y Ajustes tienen el mismo blanco que las de Clientes.\n• El aviso al restaurar un respaldo ya no menciona Sesiones Dev."
+  "versionCode": 165,
+  "versionName": "2.1.165",
+  "apk": "Sesiones-165.apk",
+  "notas": "• Clientes: sin píldora de pago. Lo que se debe aparece como texto en su color al final de la línea de abajo, solo cuando hay algo que cobrar. Tócalo para cobrar.\n• En todos los temas, claro y oscuro."
 }
