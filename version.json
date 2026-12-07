@@ -1,6 +1,6 @@
 {
-  "versionCode": 163,
-  "versionName": "2.1.163",
-  "apk": "Sesiones-163.apk",
-  "notas": "• Sesiones claro: tarjetas más blancas y limpias, como en el diseño.\n• Sesiones claro: el paquete escondido brilla en el color del cliente y se apaga al jalarlo.\n• Tablet y Fold: los paquetes apilados de Sesiones claro ya no son transparentes.\n• Calendario de Sesiones claro: «Sin registrar» ahora es un aro punteado.\n• «Debe 1 paquete» en singular y textos de respaldo más claros."
+  "versionCode": 164,
+  "versionName": "2.1.164",
+  "apk": "Sesiones-164.apk",
+  "notas": "• Sesiones claro: el fondo de Clientes, Calendario, Pagos y Ajustes es más claro.\n• Sesiones claro: el paquete escondido brilla desde sus bordes hacia adentro, sin cortarse.\n• Sesiones claro: las tarjetas de Calendario, Pagos y Ajustes tienen el mismo blanco que las de Clientes.\n• El aviso al restaurar un respaldo ya no menciona Sesiones Dev."
 }
