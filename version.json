@@ -1,6 +1,6 @@
 {
-  "versionCode": 166,
-  "versionName": "2.1.166",
-  "apk": "Sesiones-166.apk",
-  "notas": "• Nitro queda solo en tu APK (en rojo en Ajustes); en Play se usa Sesiones.\n• Sesiones claro: gris del tema en lugar del beige, colores vivos al elegir el color y el resumen de Pagos sin tarjeta.\n• Botones conectados en Registrar pago y Compartir tarjeta; atrás a la derecha del título.\n• Los montos de la ficha cuentan en medio segundo, sin quedarse en 0."
+  "versionCode": 167,
+  "versionName": "2.1.167",
+  "apk": "Sesiones-167.apk",
+  "notas": "• Sesiones oscuro: el resumen de Pagos sin tarjeta (sin fondo, borde ni sombra), como en claro."
 }
