@@ -1,6 +1,6 @@
 {
-  "versionCode": 167,
-  "versionName": "2.1.167",
-  "apk": "Sesiones-167.apk",
-  "notas": "• Sesiones oscuro: el resumen de Pagos sin tarjeta (sin fondo, borde ni sombra), como en claro."
+  "versionCode": 168,
+  "versionName": "2.1.168",
+  "apk": "Sesiones-168.apk",
+  "notas": "• Versión gratis con 3 clientes (antes 1).\n• Ajustes › Acerca de: «Califica Sesiones» abre Google Play para dejar estrellas y un comentario.\n• Widget «Mi tarjeta · solo ver»: ahora respeta «Barra» después de haber elegido «Anillo».\n• Textos en español neutro: «Agregar al inicio», «marcar» las sesiones, «Recuperar», «Crear un link nuevo»."
 }
