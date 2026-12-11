@@ -1,6 +1,6 @@
 {
-  "versionCode": 168,
-  "versionName": "2.1.168",
-  "apk": "Sesiones-168.apk",
-  "notas": "• Versión gratis con 3 clientes (antes 1).\n• Ajustes › Acerca de: «Califica Sesiones» abre Google Play para dejar estrellas y un comentario.\n• Widget «Mi tarjeta · solo ver»: ahora respeta «Barra» después de haber elegido «Anillo».\n• Textos en español neutro: «Agregar al inicio», «marcar» las sesiones, «Recuperar», «Crear un link nuevo»."
+  "versionCode": 169,
+  "versionName": "2.1.169",
+  "apk": "Sesiones-169.apk",
+  "notas": "• Gratis con 3 clientes: al elegir quiénes siguen gratis, el candado desaparece al momento de los elegidos."
 }
