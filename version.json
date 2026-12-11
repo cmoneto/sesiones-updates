@@ -1,6 +1,6 @@
 {
-  "versionCode": 169,
-  "versionName": "2.1.169",
-  "apk": "Sesiones-169.apk",
-  "notas": "• Gratis con 3 clientes: al elegir quiénes siguen gratis, el candado desaparece al momento de los elegidos."
+  "versionCode": 170,
+  "versionName": "2.1.170",
+  "apk": "Sesiones-170.apk",
+  "notas": "• Nueva rama «Tomo clases»: al abrir por primera vez, la app pregunta cómo la vas a usar.\n• Ajustes › Cómo usas Sesiones: cambia entre «Doy clases» y «Tomo clases».\n• En «Tomo clases»: cada tarjeta es una clase con su profesor, agrupadas por persona (tú y tus hijos), y lo que pagas."
 }
