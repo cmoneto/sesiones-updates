@@ -1,6 +1,6 @@
 {
-  "versionCode": 171,
-  "versionName": "2.1.171",
-  "apk": "Sesiones-171.apk",
-  "notas": "• Ajustes › Laboratorio (solo APK): «Ver la pregunta inicial», para probar «¿Cómo vas a usar Sesiones?»."
+  "versionCode": 172,
+  "versionName": "2.1.172",
+  "apk": "Sesiones-172.apk",
+  "notas": "• Widget en «Tomo clases»: al terminar el paquete ya no ofrece enviar resumen al profesor; va directo a «¿Ya pagaste el siguiente?»."
 }
