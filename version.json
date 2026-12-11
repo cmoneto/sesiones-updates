@@ -1,6 +1,6 @@
 {
-  "versionCode": 172,
-  "versionName": "2.1.172",
-  "apk": "Sesiones-172.apk",
-  "notas": "• Widget en «Tomo clases»: al terminar el paquete ya no ofrece enviar resumen al profesor; va directo a «¿Ya pagaste el siguiente?»."
+  "versionCode": 173,
+  "versionName": "2.1.173",
+  "apk": "Sesiones-173.apk",
+  "notas": "• Cada rama tiene su propia lista: al cambiar entre «Doy clases» y «Tomo clases» las tarjetas ya no se mezclan.\n• En «Mis clases» aparecen las tarjetas que te compartieron, sin botón, y dicen quién las maneja."
 }
