@@ -1,6 +1,6 @@
 {
-  "versionCode": 170,
-  "versionName": "2.1.170",
-  "apk": "Sesiones-170.apk",
-  "notas": "• Nueva rama «Tomo clases»: al abrir por primera vez, la app pregunta cómo la vas a usar.\n• Ajustes › Cómo usas Sesiones: cambia entre «Doy clases» y «Tomo clases».\n• En «Tomo clases»: cada tarjeta es una clase con su profesor, agrupadas por persona (tú y tus hijos), y lo que pagas."
+  "versionCode": 171,
+  "versionName": "2.1.171",
+  "apk": "Sesiones-171.apk",
+  "notas": "• Ajustes › Laboratorio (solo APK): «Ver la pregunta inicial», para probar «¿Cómo vas a usar Sesiones?»."
 }
