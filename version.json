@@ -1,6 +1,6 @@
 {
-  "versionCode": 178,
-  "versionName": "2.1.178",
-  "apk": "Sesiones-178.apk",
-  "notas": "• Tema Nitro con diseño nuevo en Pagos: resumen del mes en la cabecera y filas planas.\n• Clientes: filtro a la derecha de la línea bajo el título, píldora de pago más chica y +1 más grande."
+  "versionCode": 179,
+  "versionName": "2.1.179",
+  "apk": "Sesiones-179.apk",
+  "notas": "- **Nitro v3 en la ficha del cliente:** cabecera viva con el punto de color, el nombre, «Volver» y «Editar»; el número grande en mono (09 / 12), el estado del pago (lima con «!» si debe: al tocarlo se cobra), «QUEDAN N» en lima y las barras «/» de lado a lado. En la hoja: horario, empezó, siguiente y termina; el mes del cliente (punto de color = hecha, anillo = lo que falta, anillo punteado = sin marcar, número tachado = no vino, la última sesión en pétalo); las acciones después del calendario; las sesiones numeradas; los paquetes anteriores, «Eliminar» y la firma de puntos al pie. Mismas acciones que antes. Al bajar, la cabecera se mueve como en Clientes. Al abrir, los bloques entran uno tras otro (ya no vuela la tarjeta). Afecta a: Nitro claro y Nitro oscuro; ficha del cliente (celular, Fold y tablet).\n- **Nitro v3 · Clientes en Fold y tablet:** las filas van juntas (sin espacio entre ellas) y más cerca del encabezado, para que entren más por columna. Afecta a: Nitro claro y Nitro oscuro; Clientes (Fold y tablet)."
 }
