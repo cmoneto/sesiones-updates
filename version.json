@@ -1,6 +1,6 @@
 {
-  "versionCode": 179,
-  "versionName": "2.1.179",
-  "apk": "Sesiones-179.apk",
-  "notas": "• Tema Nitro con diseño nuevo en la ficha del cliente: cabecera viva, número grande, calendario y acciones debajo.\n• Clientes en Fold y tablet: filas juntas y más cerca del encabezado."
+  "versionCode": 180,
+  "versionName": "2.1.180",
+  "apk": "Sesiones-180.apk",
+  "notas": "• Pagos se actualiza en el momento al registrar un pago.\n• Tema Nitro claro: el fondo de la hoja es el vidrio de Ajustes.\n• Tema Nitro: el encabezado pasa detrás de la hoja al bajar; píldora de pago más chica, +1 más arriba y 3 filas por columna en Fold y tablet."
 }
