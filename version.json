@@ -1,6 +1,6 @@
 {
-  "versionCode": 180,
-  "versionName": "2.1.180",
-  "apk": "Sesiones-180.apk",
-  "notas": "• Pagos se actualiza en el momento al registrar un pago.\n• Tema Nitro claro: el fondo de la hoja es el vidrio de Ajustes.\n• Tema Nitro: el encabezado pasa detrás de la hoja al bajar; píldora de pago más chica, +1 más arriba y 3 filas por columna en Fold y tablet."
+  "versionCode": 181,
+  "versionName": "2.1.181",
+  "apk": "Sesiones-181.apk",
+  "notas": "• Tema Nitro: las barras de progreso se llenan al aparecer.\n• Tema Nitro claro: borde en cada barra y líneas entre filas más oscuras."
 }
