@@ -1,6 +1,6 @@
 {
-  "versionCode": 173,
-  "versionName": "2.1.173",
-  "apk": "Sesiones-173.apk",
-  "notas": "• Cada rama tiene su propia lista: al cambiar entre «Doy clases» y «Tomo clases» las tarjetas ya no se mezclan.\n• En «Mis clases» aparecen las tarjetas que te compartieron, sin botón, y dicen quién las maneja."
+  "versionCode": 174,
+  "versionName": "2.1.174",
+  "apk": "Sesiones-174.apk",
+  "notas": "• Tema Nitro con diseño nuevo en Clientes: cabecera viva, filas planas, barras «/» y el +1 en forma de pétalo.\n• Barra de menú azul noche con la pestaña elegida en lima."
 }
