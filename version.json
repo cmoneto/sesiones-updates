@@ -1,6 +1,6 @@
 {
-  "versionCode": 175,
-  "versionName": "2.1.175",
-  "apk": "Sesiones-175.apk",
-  "notas": "• Tema Nitro con diseño nuevo en el Calendario: el día elegido en un pétalo, la semana por horas y la agenda con «Hecha», «Marcar» y el +1.\n• Clientes: el punto de color alineado con el nombre y filas más juntas."
+  "versionCode": 176,
+  "versionName": "2.1.176",
+  "apk": "Sesiones-176.apk",
+  "notas": "• Tema Nitro: encabezados y filtros en el mismo lugar que el tema normal.\n• Barras «/» con las hechas separadas de las que faltan, en degradé verde."
 }
